@@ -1,524 +1,1624 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/jpeg" href="logo.jpg">
-    <title>About Nitish | The Real Story</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --bg-page: #EAE9E4; --bg-main: #F8F7F4; --bg-glass: rgba(248,247,244,0.88);
-            --text-main: #111111; --text-mute: #555555; --border: #111111; --border-dim: #dddddd;
-            --highlight: rgba(17,17,17,0.04);
-            --ff-head: 'Bricolage Grotesque',sans-serif; --ff-body: 'Inter',sans-serif;
-            --ff-mono: 'JetBrains Mono',monospace; --ease: cubic-bezier(0.25,1,0.5,1);
-        }
-        :root[data-theme="dark"] {
-            --bg-page: #0A0A0A; --bg-main: #121212; --bg-glass: rgba(18,18,18,0.88);
-            --text-main: #F4F4F0; --text-mute: #A0A0A0; --border: #444444; --border-dim: #2a2a2a;
-            --highlight: rgba(244,244,240,0.06);
-        }
-        * { margin:0; padding:0; box-sizing:border-box; }
-        
-        html { font-size:16px; overflow-x:clip; }
-        body { font-family:var(--ff-body); background:var(--bg-page); color:var(--text-main); min-height:100vh; transition:background 0.6s var(--ease),color 0.6s var(--ease); cursor:none; overflow-x:clip; }
-        a,button { color:inherit; text-decoration:none; cursor:none; border:none; background:none; }
-        strong { font-weight:700; color:var(--text-main); }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
 
-        /* CURSOR */
-        .c-dot { width:6px; height:6px; background:var(--text-main); border-radius:50%; position:fixed; pointer-events:none; z-index:999999; transform:translate(-50%,-50%); transition:background 0.3s; }
-        .c-ring { width:40px; height:40px; border:1.5px solid var(--text-mute); border-radius:50%; position:fixed; pointer-events:none; z-index:999998; transform:translate(-50%,-50%); transition:width 0.3s var(--ease),height 0.3s var(--ease),border-color 0.3s,background 0.3s; }
-        .c-ring.expand { width:60px; height:60px; border-color:transparent; background:var(--highlight); backdrop-filter:blur(4px); }
-        @media(max-width:900px){ body,a,button{cursor:auto!important;} .c-dot,.c-ring{display:none;} }
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CMVWM5299"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-8CMVWM5299');
+  </script>
 
-        body::before { content:""; position:fixed; inset:0; z-index:99990; pointer-events:none; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); opacity:0.03; mix-blend-mode:overlay; }
+  <!-- Primary & Recruiter Technical SEO (Invisible to page visitors) -->
+  <title>About Nitish Redhu | Data Analyst Portfolio</title>
+  <meta name="description"
+    content="About Nitish Redhu (Nitish) — B.Tech IT student at JMIT Radaur, Haryana. Certified in Google Data Analytics, SQL, Power BI, Excel, Python, and R. Skilled in data analysis, MIS reporting, data cleaning, and data operations." />
+  <meta name="keywords"
+    content="Nitish, Nitish Redhu, About Nitish Redhu, Data Analyst, MIS Executive, Data Entry, Data Operations, Data Analyst Intern, Data Analytics Internship, SQL, PostgreSQL, Power BI, Excel, Python, R, Haryana, Gurugram, Delhi NCR, India" />
+  <meta name="author" content="Nitish Redhu" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nitinredhu.github.io/about.html" />
 
-        /* ======== SCROLL SEQUENCE ======== */
-        /* Height badha di 400vh kyunki ab 4 words hain */
-        #scroll-sequence { position:relative; height:400vh; }
-        
-        #sequence-sticky { position:sticky; top:0; height:100vh; width:100%; overflow:hidden; display:flex; align-items:center; justify-content:center; }
-        #word-stage { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }
+  <!-- Open Graph / Social Link Preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Nitish Redhu" />
+  <meta property="og:title" content="About Nitish Redhu | Data Analyst Portfolio" />
+  <meta property="og:description"
+    content="I turn 'why is this happening?' into clear answers using data. Explore Nitish Redhu's journey, workflow, skills, and credentials." />
+  <meta property="og:url" content="https://nitinredhu.github.io/about.html" />
+  <meta property="og:image" content="https://nitinredhu.github.io/nitish.webp" />
 
-        .scroll-word {
-            font-family:var(--ff-head);
-            /* Size wapas bada kar diya kyunki words single hain */
-            font-size:clamp(15vw,21vw,23vw); 
-            font-weight:800;
-            letter-spacing:-0.04em;
-            line-height:1;
-            color:var(--text-main);
-            position:absolute;
-            user-select:none;
-            text-align:center;
-            width:100%;
-            will-change: transform, opacity, filter; 
-        }
+  <!-- Structured Data Schema (ProfilePage & Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Nitish Redhu",
+      "alternateName": "Nitish",
+      "url": "https://nitinredhu.github.io/about.html",
+      "image": "https://nitinredhu.github.io/nitish.webp",
+      "email": "mailto:nitinredhu97@gmail.com",
+      "jobTitle": "Data Analyst",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Haryana",
+        "addressCountry": "IN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Seth Jai Parkash Mukand Lal Institute of Engineering and Technology (JMIT), Radaur"
+      },
+      "knowsAbout": [
+        "Data Analytics",
+        "Data Analysis",
+        "MIS Executive",
+        "MIS Reporting",
+        "Data Entry",
+        "Data Cleaning",
+        "SQL",
+        "PostgreSQL",
+        "Power BI",
+        "DAX",
+        "Excel",
+        "Python",
+        "R",
+        "Statistical Analysis"
+      ],
+      "hasOccupation": [
+        { "@type": "Occupation", "name": "Data Analyst" },
+        { "@type": "Occupation", "name": "MIS Executive" },
+        { "@type": "Occupation", "name": "Data Entry Operator" },
+        { "@type": "Occupation", "name": "Data Analytics Intern" }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/nitish-redhu/",
+        "https://github.com/nitinredhu"
+      ]
+    }
+  }
+  </script>
 
-        .name-word {
-            background: linear-gradient(135deg, var(--text-main) 0%, #888888 100%);
-            background-clip: text;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+  <!-- Typography & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
-        /* scroll hint */
-        #scroll-hint { position:absolute; bottom:2.5rem; left:50%; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:0.5rem; font-family:var(--ff-mono); font-size:0.7rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--text-mute); opacity:1; transition:opacity 0.4s; animation:bounce 2s ease-in-out infinite; }
-        #scroll-hint.hidden { opacity:0; pointer-events:none; }
-        @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0);} 50%{transform:translateX(-50%) translateY(8px);} }
-        .scroll-hint-arrow { width:20px; height:20px; border-right:2px solid var(--text-mute); border-bottom:2px solid var(--text-mute); transform:rotate(45deg); }
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & LIGHT / DARK THEME
+       ========================================================================== */
+    :root {
+      --bg-page: #EAE9E4;
+      --bg-main: #F8F7F4;
+      --bg-card: #F1F0EB;
+      --bg-glass: rgba(248, 247, 244, 0.9);
+      --text-main: #111111;
+      --text-mute: #555555;
+      --accent-red: #C85538;
+      --border: #111111;
+      --border-dim: #DDDDDD;
+      --highlight: rgba(17, 17, 17, 0.045);
 
-        /* ======== MAIN CONTENT (WINDOW FRAME) ======== */
-        #main-content { background:var(--bg-page); padding:2rem; }
-        .window-frame { width:92vw; max-width:1100px; margin:0 auto; background:var(--bg-main); border:1px solid var(--border); border-radius:14px; box-shadow:0 40px 100px rgba(0,0,0,0.09); display:flex; flex-direction:column; position:relative; z-index:10; transition:background 0.6s var(--ease),border-color 0.6s var(--ease); overflow:hidden; margin-bottom:2rem; }
+      --ff-head: 'Bricolage Grotesque', sans-serif;
+      --ff-body: 'Inter', sans-serif;
+      --ff-mono: 'JetBrains Mono', monospace;
 
-        .window-header { height:60px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; padding:0 2.5rem; background:var(--bg-glass); backdrop-filter:blur(20px); position:sticky; top:0; z-index:100; border-radius:14px 14px 0 0; }
-        .dots { display:flex; gap:0.5rem; }
-        .dot { width:12px; height:12px; border-radius:50%; border:1px solid var(--border); }
-        .dot:nth-child(3) { background:var(--border); }
-        .nav-links { display:flex; gap:2.5rem; align-items:center; font-family:var(--ff-mono); font-size:0.82rem; text-transform:uppercase; font-weight:700; }
-        .nav-links a { position:relative; padding-bottom:4px; color:var(--text-mute); transition:color 0.3s; }
-        .nav-links a:hover { color:var(--text-main); }
-        .nav-links a::after { content:''; position:absolute; left:0; bottom:0; width:0%; height:2px; background:var(--text-main); transition:width 0.3s var(--ease); }
-        .nav-links a:hover::after { width:100%; }
-        @media(max-width:768px){ .nav-links{gap:1rem;font-size:0.7rem;} }
-
-        .page-content { padding:4rem 4rem 5rem; }
-        @media(max-width:900px){ .page-content{padding:2.5rem 1.5rem 3rem;} }
-
-        .hero-section { width: 100%; margin-bottom: 5rem; padding-bottom: 5rem; border-bottom: 1px dashed var(--border-dim); }
-        .final-hero-inner { display:flex; align-items:center; justify-content:space-between; width:100%; gap:5rem; flex-direction:row; }
-        
-        .fh-text { flex:1; display:flex; flex-direction:column; gap:1.5rem; }
-        .fh-badge { display:inline-flex; align-items:center; gap:0.6rem; font-family:var(--ff-mono); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; border:1px solid var(--border-dim); padding:0.5rem 1.2rem; border-radius:100px; background:var(--bg-page); color:var(--text-mute); width:fit-content; }
-        .fh-badge-dot { width:7px; height:7px; background:#22c55e; border-radius:50%; box-shadow:0 0 8px #22c55e; animation:blink 2s infinite; }
-
-        .fh-title { font-family:var(--ff-head); font-size:clamp(3.5rem,6vw,5.5rem); font-weight:800; line-height:1.05; letter-spacing:-0.04em; color:var(--text-main); }
-        .fh-title .line2 { display:block; position:relative; width:fit-content; }
-        .fh-title .line2::after { content:''; position:absolute; left:0; bottom:-4px; width:100%; height:4px; background:var(--text-main); border-radius:2px; transform:scaleX(0); transform-origin:left; transition:transform 1s var(--ease) 0.4s; }
-        .hero-section.active .fh-title .line2::after { transform:scaleX(1); }
-
-        .fh-subtitle { font-size:1.15rem; color:var(--text-mute); line-height:1.75; max-width:440px; }
-        .fh-meta { display:flex; flex-direction:column; gap:0.5rem; font-family:var(--ff-mono); font-size:0.78rem; color:var(--text-mute); text-transform:uppercase; letter-spacing:0.06em; }
-        .fh-meta span { display:flex; align-items:center; gap:0.5rem; }
-
-        .fh-image { flex:0 0 auto; display:flex; justify-content:flex-end; }
-        .profile-card { position:relative; width:300px; border-radius:24px; box-shadow:0 30px 60px rgba(0,0,0,0.15); will-change:transform; transition:transform 0.4s var(--ease),box-shadow 0.4s var(--ease); }
-        .profile-card:hover { box-shadow:0 40px 80px rgba(0,0,0,0.2); }
-        .profile-card img { width:100%; height:auto; object-fit:cover; border-radius:24px; border:1px solid var(--border-dim); display:block; }
-
-        .reveal { opacity:0; transform:translateY(35px); transition:opacity 0.85s var(--ease),transform 0.85s var(--ease); will-change:opacity,transform; }
-        .reveal.from-left { transform:translateX(-35px); }
-        .reveal.from-right { transform:translateX(35px); }
-        .reveal.scale-in { transform:scale(0.95); }
-        .reveal.active { opacity:1; transform:none; }
-        .d-1{transition-delay:0.1s;} .d-2{transition-delay:0.22s;} .d-3{transition-delay:0.34s;} .d-4{transition-delay:0.46s;}
-
-        .sec-head { position:relative; display:block; font-family:var(--ff-mono); font-size:0.82rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--text-main); border-bottom:1px solid var(--border-dim); padding-bottom:1rem; margin-bottom:2.5rem; font-weight:700; }
-        .sec-head::before { content:""; position:absolute; left:-1.5rem; top:4px; width:8px; height:8px; background:var(--text-main); border-radius:50%; }
-
-        .node-banner { position:relative; width:100%; height:220px; background:var(--bg-page); border:1px solid var(--border-dim); border-radius:14px; margin-bottom:5rem; overflow:hidden; }
-        #node-canvas { position:absolute; inset:0; width:100%; height:100%; }
-        .node-pills { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; gap:1rem; flex-wrap:wrap; padding:1rem; z-index:2; pointer-events:none; }
-        .npill { background:var(--bg-main); color:var(--text-main); font-family:var(--ff-mono); font-size:0.82rem; font-weight:700; padding:0.65rem 1.3rem; border-radius:100px; border:1px solid var(--border-dim); box-shadow:0 8px 20px rgba(0,0,0,0.07); display:flex; align-items:center; gap:0.55rem; pointer-events:auto; transition:border-color 0.3s,transform 0.3s; }
-        .npill:hover { border-color:var(--text-main); transform:translateY(-4px) scale(1.04); }
-        .npill i { color:var(--text-mute); }
-
-        .story-section { margin-bottom:6rem; width:100%; }
-        .story-card { background:var(--bg-page); border:1px solid var(--border-dim); border-radius:14px; padding:3.5rem 4rem; box-shadow:0 10px 30px rgba(0,0,0,0.03); }
-        .story-text p { font-size:1.08rem; line-height:1.85; color:var(--text-mute); margin-bottom:1.6rem; }
-        .story-text p:last-child { margin-bottom:0; }
-        @media(max-width:768px){ .story-card{padding:2rem 1.5rem;} }
-
-        .arsenal-section { margin-bottom:6rem; }
-        .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.5rem; }
-        .skill-box { background:var(--bg-page); border:1px solid var(--border-dim); padding:2rem 1.5rem; border-radius:10px; display:flex; flex-direction:column; gap:0.8rem; transition:border-color 0.3s,transform 0.3s var(--ease),box-shadow 0.3s; position:relative; overflow:hidden; }
-        .skill-box::before { content:''; position:absolute; top:0; left:0; width:100%; height:2px; background:var(--text-main); transform:scaleX(0); transform-origin:left; transition:transform 0.4s var(--ease); }
-        .skill-box:hover { border-color:var(--text-main); transform:translateY(-5px); box-shadow:0 18px 40px rgba(0,0,0,0.07); }
-        .skill-box:hover::before { transform:scaleX(1); }
-        .skill-icon { font-size:2rem; color:var(--text-main); }
-        .skill-title { font-family:var(--ff-head); font-size:1.35rem; font-weight:700; letter-spacing:-0.02em; }
-        .skill-desc { font-size:0.93rem; color:var(--text-mute); line-height:1.65; }
-
-        .timeline-section { margin-bottom:6rem; }
-        .timeline { position:relative; padding-left:2rem; }
-        .timeline::before { content:''; position:absolute; left:0; top:0; bottom:0; width:2px; background:var(--border-dim); }
-        .timeline-item { position:relative; margin-bottom:2.5rem; padding-left:1.5rem; }
-        .timeline-item::before { content:''; position:absolute; left:-2.45rem; top:6px; width:12px; height:12px; border-radius:50%; background:var(--bg-main); border:2px solid var(--text-main); transition:background 0.3s; }
-        .timeline-item:hover::before { background:var(--text-main); }
-        .tl-date { font-family:var(--ff-mono); font-size:0.75rem; text-transform:uppercase; color:var(--text-mute); font-weight:700; margin-bottom:0.4rem; letter-spacing:0.06em; }
-        .tl-title { font-family:var(--ff-head); font-size:1.2rem; font-weight:700; margin-bottom:0.4rem; }
-        .tl-desc { font-size:0.95rem; color:var(--text-mute); line-height:1.6; }
-
-        .edu-cert-section { display:grid; grid-template-columns:1fr 1fr; gap:4rem; margin-bottom:6rem; }
-        @media(max-width:900px){ .edu-cert-section{grid-template-columns:1fr;gap:3rem;} }
-        .edu-item { margin-bottom:2rem; padding-left:1.5rem; border-left:2px solid var(--border-dim); position:relative; }
-        .edu-item::before { content:''; position:absolute; left:-6px; top:5px; width:10px; height:10px; background:var(--bg-main); border:2px solid var(--text-main); border-radius:50%; }
-        .edu-title { font-family:var(--ff-head); font-size:1.25rem; font-weight:700; margin-bottom:0.4rem; }
-        .edu-meta { font-family:var(--ff-mono); font-size:0.78rem; color:var(--text-mute); text-transform:uppercase; margin-bottom:0.8rem; font-weight:700; }
-        .edu-desc { font-size:0.95rem; line-height:1.65; color:var(--text-mute); }
-        .certs-container { display:flex; flex-direction:column; gap:0.9rem; }
-        .cert-tag { display:flex; align-items:center; gap:1rem; border:1px solid var(--border-dim); padding:0.9rem 1.1rem; border-radius:8px; font-family:var(--ff-mono); font-size:0.82rem; font-weight:600; background:var(--bg-page); transition:background 0.2s,border-color 0.3s,transform 0.2s; }
-        .cert-tag:hover { background:var(--highlight); border-color:var(--text-main); transform:translateX(4px); }
-        .cert-tag i { color:#f59e0b; font-size:1.1rem; flex-shrink:0; }
-
-        .looking-for { background:var(--text-main); color:var(--bg-main); padding:4rem 3rem; border-radius:14px; text-align:center; position:relative; overflow:hidden; }
-        .looking-for::before { content:'👋'; position:absolute; font-size:8rem; opacity:0.06; right:-1rem; bottom:-2rem; pointer-events:none; }
-        .looking-for h3 { font-family:var(--ff-head); font-size:2.2rem; font-weight:800; letter-spacing:-0.03em; margin-bottom:1rem; }
-        .looking-for p { font-size:1.05rem; line-height:1.75; opacity:0.75; max-width:580px; margin:0 auto 2rem auto; }
-        .lf-btn { display:inline-flex; align-items:center; gap:0.6rem; background:var(--bg-main); color:var(--text-main); font-family:var(--ff-mono); font-size:0.82rem; font-weight:700; text-transform:uppercase; padding:0.85rem 2rem; border-radius:6px; border:none; cursor:none; transition:transform 0.2s,box-shadow 0.2s; }
-        .lf-btn:hover { transform:translateY(-3px); box-shadow:0 10px 25px rgba(0,0,0,0.2); }
-
-        @media(max-width:900px){
-            .final-hero-inner { flex-direction:column-reverse; gap:2.5rem; align-items:center; text-align:center; }
-            .fh-text { align-items:center; }
-            .fh-subtitle { max-width:100%; }
-            .fh-badge { align-self:center; }
-            .profile-card { width:220px; }
-        }
-        /* Mobile specific fixes for About Page */
-@media (max-width: 768px) {
-    /* Animation container ki height aur overflow fix */
-    #scroll-sequence { 
-        height: 180vh !important; /* Height thodi kam ki taki scroll lamba na khiche */
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-smooth: cubic-bezier(0.25, 1, 0.5, 1);
     }
 
-    /* Words ko stack hone se rokne ke liye size aur positioning */
-    .scroll-word {
-        font-size: 15vw !important; /* Text thoda chota taki screen se bahar na jaye */
-        width: 100% !important;
-        left: 0 !important;
-        text-align: center;
+    :root[data-theme="dark"] {
+      --bg-page: #0A0A0A;
+      --bg-main: #121212;
+      --bg-card: #181818;
+      --bg-glass: rgba(18, 18, 18, 0.9);
+      --text-main: #F4F4F0;
+      --text-mute: #A0A0A0;
+      --accent-red: #FF3B24;
+      --border: #383838;
+      --border-dim: #262626;
+      --highlight: rgba(244, 244, 240, 0.06);
     }
 
-    /* Main content frame ki spacing */
-    #main-content {
-        padding: 1rem !important;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
+    html,
+    body {
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      font-family: var(--ff-body);
+      background: var(--bg-page);
+      color: var(--text-main);
+      transition: background 0.5s var(--ease-smooth), color 0.5s var(--ease-smooth);
+    }
+
+    body {
+      padding: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* Subtle Editorial Paper Grain */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: 0.03;
+      mix-blend-mode: overlay;
+    }
+
+    a,
+    button {
+      color: inherit;
+      text-decoration: none;
+      border: none;
+      background: none;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    strong {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    /* ==========================================================================
+       2. OUTER WINDOW FRAME & STICKY 56PX TOP BAR
+       ========================================================================== */
     .window-frame {
-        width: 100% !important;
-        border-radius: 8px;
+      width: 100%;
+      max-width: 1460px;
+      height: 100%;
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.09);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      transition: background 0.5s var(--ease-smooth), border-color 0.5s var(--ease-smooth);
     }
 
-    .page-content {
-        padding: 2rem 1.2rem !important;
+    .window-header {
+      height: 56px;
+      min-height: 56px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 2.5rem;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
     }
 
-    /* Hero section (Nitish Photo + Text) */
-    .final-hero-inner {
-        flex-direction: column-reverse !important; /* Photo upar, text niche */
-        gap: 2rem !important;
+    .dots {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
     }
 
-    .fh-title {
-        font-size: 2.8rem !important;
-        text-align: center;
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
     }
 
-    .fh-subtitle {
-        text-align: center;
-        font-size: 1rem;
+    .dot:nth-child(3) {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
     }
 
-    .fh-badge {
-        margin: 0 auto;
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
     }
 
-    .fh-meta {
-        align-items: center;
+    .nav-links a {
+      position: relative;
+      padding-bottom: 3px;
+      color: var(--text-mute);
+      transition: color 0.25s ease;
     }
 
-    /* Skills pills ko stack karne ke liye */
-    .node-pills {
-        gap: 0.5rem !important;
+    .nav-links a:hover {
+      color: var(--text-main);
     }
 
-    .npill {
-        font-size: 0.7rem !important;
-        padding: 0.5rem 1rem !important;
-    }
-    /* Title ko screen ke andar lane ke liye */
-    .sec-head {
-        margin-left: 1.5rem !important; /* Left margin badha diya */
-        padding-left: 0.5rem !important;
-        font-size: 0.75rem !important; /* Mobile ke liye thoda chota */
-    }
-
-    /* Dot ko sahi jagah set karne ke liye */
-    .sec-head::before {
-        left: -1.2rem !important; /* Dot ko text ke paas kiya */
-        top: 6px !important;
-        width: 6px !important;
-        height: 6px !important;
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background: var(--accent-red);
+      transition: width 0.3s var(--ease-smooth);
     }
 
-    /* Page padding adjust karein taaki content chipke na */
-    .page-content {
-        padding: 2rem 1.5rem !important;
+    .nav-links a:hover::after {
+      width: 100%;
     }
-}
-    </style>
+
+    .theme-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border-dim);
+      background: var(--bg-card);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent-red);
+      transform: rotate(180deg);
+    }
+
+    /* ==========================================================================
+       3. FULL-SCREEN SECTION SNAP CONTAINER (100% VIEWPORT PER SECTION)
+       ========================================================================== */
+    .snap-container {
+      flex: 1;
+      height: calc(100% - 56px);
+      overflow-y: auto;
+      overflow-x: hidden;
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      position: relative;
+    }
+
+    .snap-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .snap-section {
+      height: 100%;
+      min-height: 100%;
+      width: 100%;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      padding: 2.5rem 5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      border-bottom: 1px solid var(--border-dim);
+    }
+
+    .snap-section:last-child {
+      border-bottom: none;
+    }
+
+    .section-inner {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    /* ==========================================================================
+       4. FIXED RIGHT-SIDE VERTICAL SECTION INDICATOR (01 - 07)
+       ========================================================================== */
+    .section-rail {
+      position: absolute;
+      right: 1.5rem;
+      top: 50%;
+      transform: translateY(calc(-50% + 28px));
+      z-index: 90;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.75rem;
+    }
+
+    .rail-num {
+      opacity: 0.45;
+      transition: opacity 0.3s ease, transform 0.3s ease, color 0.3s ease;
+    }
+
+    .rail-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--border-dim);
+      border: 1px solid var(--text-mute);
+      transition: all 0.3s var(--ease-out-expo);
+    }
+
+    .rail-item:hover .rail-num,
+    .rail-item.active .rail-num {
+      opacity: 1;
+      color: var(--text-main);
+      transform: translateX(-2px);
+    }
+
+    .rail-item.active .rail-dot {
+      height: 22px;
+      border-radius: 99px;
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+    }
+
+    /* ==========================================================================
+       5. KINETIC TYPOGRAPHY & FOCUS-BLUR REVEAL ANIMATIONS
+       ========================================================================== */
+    .k-reveal {
+      opacity: 0;
+      transform: translateY(28px) scale(0.975);
+      filter: blur(10px);
+      transition:
+        opacity 0.85s var(--ease-out-expo),
+        transform 0.85s var(--ease-out-expo),
+        filter 0.85s var(--ease-out-expo);
+      transition-delay: var(--d, 0s);
+      will-change: opacity, transform, filter;
+    }
+
+    .snap-section.is-visible .k-reveal {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0px);
+    }
+
+    /* Shared Editorial Section Headers */
+    .sec-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--ff-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-mute);
+      margin-bottom: 0.65rem;
+    }
+
+    .sec-eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      flex-shrink: 0;
+    }
+
+    .sec-heading {
+      font-family: var(--ff-head);
+      font-size: clamp(2.2rem, 4vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.035em;
+      color: var(--text-main);
+      margin-bottom: 2.2rem;
+    }
+
+    /* ==========================================================================
+       6. SECTION 01 — EDITORIAL POP-OUT HERO (ZERO TOP/BOTTOM WASTE)
+       ========================================================================== */
+    #sec-01 {
+      padding: 1rem 4rem 0 4.5rem;
+      justify-content: flex-end;
+    }
+
+    .hero-grid {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      align-items: end;
+      gap: 1rem;
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.15rem;
+      padding-bottom: clamp(1.2rem, 2.5vh, 2.2rem);
+      height: 100%;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--ff-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-mute);
+    }
+
+    .hero-eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      box-shadow: 0 0 10px rgba(200, 85, 56, 0.85);
+      animation: redDotBlink 1.5s ease-in-out infinite;
+    }
+
+    @keyframes redDotBlink {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 10px rgba(200, 85, 56, 0.85);
+      }
+      50% {
+        opacity: 0.2;
+        transform: scale(0.75);
+        box-shadow: 0 0 2px rgba(200, 85, 56, 0.2);
+      }
+    }
+
+    .hero-title-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-headline {
+      font-family: var(--ff-head);
+      font-size: clamp(3.4rem, 6.2vw, 5.8rem);
+      font-weight: 800;
+      line-height: 0.96;
+      letter-spacing: -0.045em;
+      color: var(--text-main);
+    }
+
+    .hero-headline .line-1 {
+      display: block;
+      white-space: nowrap;
+    }
+
+    .hero-headline .line-2 {
+      display: inline-block;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    .hero-headline .line-2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 5px;
+      background: var(--accent-red);
+      border-radius: 3px;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.9s var(--ease-out-expo) 0.35s;
+    }
+
+    #sec-01.is-visible .hero-headline .line-2::after {
+      transform: scaleX(1);
+    }
+
+    .hero-inline-note {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-bottom: 14px;
+      font-family: var(--ff-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1.45;
+      text-transform: uppercase;
+      color: var(--text-mute);
+    }
+
+    .hero-inline-note span:first-child {
+      color: var(--text-main);
+    }
+
+    .hero-inline-note .note-rule {
+      width: 44px;
+      height: 2px;
+      background: var(--accent-red);
+      margin-top: 2px;
+    }
+
+    .hero-bio {
+      font-size: clamp(1rem, 1.15vw, 1.14rem);
+      line-height: 1.7;
+      color: var(--text-mute);
+      max-width: 500px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-hero-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: var(--text-main);
+      color: var(--bg-main);
+      font-family: var(--ff-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.92rem 1.75rem;
+      border-radius: 6px;
+      transition: background 0.25s ease, color 0.25s ease, transform 0.25s var(--ease-smooth);
+    }
+
+    .btn-hero-primary:hover {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .btn-hero-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      font-family: var(--ff-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.92rem 1.65rem;
+      border-radius: 6px;
+      transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s var(--ease-smooth);
+    }
+
+    .btn-hero-outline:hover {
+      background: var(--highlight);
+      border-color: var(--accent-red);
+      transform: translateY(-2px);
+    }
+
+    /* Editorial Stats Row */
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      margin-top: 0.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-dim);
+      max-width: 500px;
+    }
+
+    .stat-block {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .stat-num {
+      font-family: var(--ff-head);
+      font-size: clamp(1.75rem, 2.5vw, 2.3rem);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+    }
+
+    .stat-lbl {
+      font-family: var(--ff-mono);
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--text-mute);
+    }
+
+    .stat-divider {
+      width: 1px;
+      height: 36px;
+      background: var(--border-dim);
+    }
+
+    /* Right Column: Large Frameless Bottom-Anchored Portrait (Zero Hover Movement) */
+    .hero-right {
+      height: 100%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+      overflow: hidden;
+    }
+
+    .portrait-wrap {
+      width: 100%;
+      max-width: 560px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+    }
+
+    .portrait-wrap img {
+      width: 100%;
+      max-height: calc(100vh - 70px);
+      object-fit: contain;
+      object-position: bottom left;
+      display: block;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      mix-blend-mode: multiply;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    :root[data-theme="dark"] .portrait-wrap img {
+      mix-blend-mode: normal;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .portrait-fallback {
+      display: none;
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+    }
+
+    /* ==========================================================================
+       7. SECTION 02 — SKILLS I KNOW (5-CARD EDITORIAL GRID)
+       ========================================================================== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.25rem;
+    }
+
+    .skill-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: 12px;
+      padding: 2rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 240px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.3s ease, transform 0.3s var(--ease-smooth), box-shadow 0.3s ease;
+    }
+
+    .skill-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--accent-red);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s var(--ease-out-expo);
+    }
+
+    .skill-card:hover {
+      border-color: var(--text-main);
+      transform: translateY(-5px);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.06);
+    }
+
+    .skill-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .skill-idx {
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-red);
+      letter-spacing: 0.06em;
+    }
+
+    .skill-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      margin-top: 2.2rem;
+    }
+
+    .skill-name {
+      font-family: var(--ff-head);
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .skill-sub {
+      font-family: var(--ff-mono);
+      font-size: 0.72rem;
+      line-height: 1.55;
+      color: var(--text-mute);
+    }
+
+    /* ==========================================================================
+       8. SECTION 03 — MY JOURNEY (4 PARAGRAPHS EDITORIAL LAYOUT)
+       ========================================================================== */
+    .journey-layout {
+      display: grid;
+      grid-template-columns: 0.35fr 0.65fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .journey-aside {
+      padding-top: 0.4rem;
+      border-top: 2px solid var(--accent-red);
+      font-family: var(--ff-mono);
+      font-size: 0.76rem;
+      line-height: 1.65;
+      color: var(--text-mute);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .journey-paragraphs {
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+    }
+
+    .journey-paragraphs p {
+      font-size: clamp(1.02rem, 1.25vw, 1.18rem);
+      line-height: 1.75;
+      color: var(--text-mute);
+    }
+
+    .journey-paragraphs p:first-child {
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       9. SECTION 04 — HOW I ACTUALLY WORK (3 WORKFLOW CARDS)
+       ========================================================================== */
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .work-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: 12px;
+      padding: 2.25rem 1.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.3s ease, transform 0.3s var(--ease-smooth), box-shadow 0.3s ease;
+    }
+
+    .work-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--accent-red);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s var(--ease-out-expo);
+    }
+
+    .work-card:hover {
+      border-color: var(--text-main);
+      transform: translateY(-5px);
+      box-shadow: 0 20px 42px rgba(0, 0, 0, 0.06);
+    }
+
+    .work-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .work-icon {
+      font-size: 1.6rem;
+      color: var(--accent-red);
+    }
+
+    .work-title {
+      font-family: var(--ff-head);
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .work-desc {
+      font-size: 0.96rem;
+      line-height: 1.68;
+      color: var(--text-mute);
+    }
+
+    /* ==========================================================================
+       10. SECTION 05 — HOW I GOT HERE (COMPACT 5-STEP TIMELINE)
+       ========================================================================== */
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border-dim);
+    }
+
+    .tl-row {
+      display: grid;
+      grid-template-columns: 115px 290px 1fr;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 1.05rem 0.5rem;
+      border-bottom: 1px solid var(--border-dim);
+      transition: background 0.25s ease, padding-left 0.25s ease;
+    }
+
+    .tl-row:hover {
+      background: var(--highlight);
+      padding-left: 1rem;
+    }
+
+    .tl-year {
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-red);
+      letter-spacing: 0.05em;
+    }
+
+    .tl-role {
+      font-family: var(--ff-head);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .tl-detail {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--text-mute);
+    }
+
+    /* ==========================================================================
+       11. SECTION 06 — EDUCATION & CERTIFICATIONS
+       ========================================================================== */
+    .cred-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 3.5rem;
+      align-items: start;
+    }
+
+    .cred-col-label {
+      font-family: var(--ff-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-mute);
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border-dim);
+    }
+
+    .edu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-left: 3px solid var(--accent-red);
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    .edu-degree {
+      font-family: var(--ff-head);
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .edu-meta {
+      font-family: var(--ff-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent-red);
+      margin-bottom: 1rem;
+    }
+
+    .edu-text {
+      font-size: 0.96rem;
+      line-height: 1.68;
+      color: var(--text-mute);
+    }
+
+    .cert-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .cert-badge {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      font-family: var(--ff-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-main);
+      transition: border-color 0.25s ease, transform 0.25s var(--ease-smooth);
+    }
+
+    .cert-badge:hover {
+      border-color: var(--accent-red);
+      transform: translateX(6px);
+    }
+
+    .cert-badge i {
+      color: var(--accent-red);
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       12. SECTION 07 — WHAT I'M LOOKING FOR (HIGH-CONTRAST CLOSING BANNER)
+       ========================================================================== */
+    .closing-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+    }
+
+    .closing-banner {
+      background: #111111;
+      color: #F8F7F4;
+      border: 1px solid #2A2A2A;
+      border-radius: 16px;
+      padding: clamp(2.5rem, 5vw, 4.5rem);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .closing-banner::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--accent-red);
+    }
+
+    .closing-title {
+      font-family: var(--ff-head);
+      font-size: clamp(2.2rem, 4.2vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      margin-bottom: 1.25rem;
+      color: #FFFFFF;
+    }
+
+    .closing-body {
+      font-size: clamp(1.02rem, 1.25vw, 1.18rem);
+      line-height: 1.75;
+      color: #C4C4BE;
+      max-width: 680px;
+      margin-bottom: 2.25rem;
+    }
+
+    .closing-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: var(--accent-red);
+      color: #FFFFFF;
+      font-family: var(--ff-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 1rem 2rem;
+      border-radius: 6px;
+      transition: transform 0.25s var(--ease-smooth), box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .closing-cta:hover {
+      background: #B0462B;
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(200, 85, 56, 0.32);
+    }
+
+    .minimal-footer {
+      text-align: center;
+      font-family: var(--ff-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-mute);
+    }
+
+    /* ==========================================================================
+       13. RESPONSIVE ADAPTATIONS (TABLET, SHORT SCREENS & MOBILE)
+       ========================================================================== */
+    @media (max-width: 1120px) {
+      .snap-section {
+        padding: 2rem 3.2rem;
+      }
+
+      #sec-01 {
+        padding: 1.5rem 3.2rem 0 3.2rem;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .skill-card {
+        min-height: 185px;
+        padding: 1.4rem 1.2rem;
+      }
+
+      .tl-row {
+        grid-template-columns: 95px 220px 1fr;
+        gap: 1rem;
+        padding: 0.8rem 0.4rem;
+      }
+    }
+
+    @media (max-width: 860px) {
+      body {
+        padding: 0.5rem;
+      }
+
+      .window-header {
+        padding: 0 1.25rem;
+      }
+
+      .nav-links {
+        gap: 1rem;
+        font-size: 0.7rem;
+      }
+
+      .section-rail {
+        display: none;
+      }
+
+      .snap-container {
+        scroll-snap-type: y proximity;
+      }
+
+      .snap-section {
+        height: auto;
+        min-height: 100%;
+        padding: 3rem 1.5rem;
+      }
+
+      #sec-01 {
+        padding: 2.2rem 1.5rem 0 1.5rem;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .hero-left {
+        padding-bottom: 0;
+      }
+
+      .hero-headline {
+        font-size: clamp(2.8rem, 11vw, 3.8rem);
+      }
+
+      .portrait-wrap {
+        max-width: 320px;
+      }
+
+      .portrait-wrap img {
+        max-height: 380px;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .journey-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .workflow-grid {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+
+      .tl-row {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+        padding: 1rem 0;
+      }
+
+      .cred-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <!-- MAIN WINDOW FRAME -->
+  <div class="window-frame">
+    <!-- STICKY 56PX TOP BAR -->
+    <header class="window-header">
+      <div class="dots" aria-hidden="true">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
 
-<div class="c-dot" id="cDot"></div>
-<div class="c-ring" id="cRing"></div>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">&larr; Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+        <button type="button" class="theme-btn" id="themeToggle" title="Toggle Light/Dark Mode" aria-label="Toggle Light and Dark Mode">
+          &#9680;
+        </button>
+      </nav>
+    </header>
 
-<section id="scroll-sequence">
-    <div id="sequence-sticky">
-        <div id="word-stage">
-            <div class="scroll-word" id="w-i">I</div>
-            <div class="scroll-word" id="w-am">am</div>
-            <div class="scroll-word name-word" id="w-nitish">Nitish</div>
-            <div class="scroll-word name-word" id="w-redhu">Redhu.</div>
+
+    <!-- FULL-SCREEN SNAP SCROLL CONTAINER -->
+    <main class="snap-container" id="snapContainer">
+
+      <!-- ==================================================================
+           SECTION 01 — EDITORIAL HERO (BOTTOM-ANCHORED FRAMELESS PORTRAIT)
+           ================================================================== -->
+      <section class="snap-section is-visible" id="sec-01" data-index="0">
+        <div class="hero-grid">
+          <!-- Left Column -->
+          <div class="hero-left">
+            <div class="hero-eyebrow k-reveal" style="--d: 0.04s;">
+              <span class="hero-eyebrow-dot"></span>
+              <span>NITISH REDHU &middot; HARYANA, INDIA</span>
+            </div>
+
+            <div class="hero-title-row k-reveal" style="--d: 0.12s;">
+              <h1 class="hero-headline">
+                <span class="line-1">I am Nitish</span>
+                <span class="line-2">Redhu.</span>
+              </h1>
+              <div class="hero-inline-note">
+                <span>B.TECH IT &middot; 2022&ndash;2026</span>
+                <span>JMIT RADAUR</span>
+                <span class="note-rule"></span>
+              </div>
+            </div>
+
+            <p class="hero-bio k-reveal" style="--d: 0.2s;">
+              I turn "why is this happening?" into clear answers using data. Currently looking for my first analyst role where I can actually make a difference.
+            </p>
+
+            <div class="hero-cta-row k-reveal" style="--d: 0.28s;">
+              <a href="index.html#projects" class="btn-hero-primary">VIEW MY WORK &#8599;</a>
+              <a href="index.html#contact" class="btn-hero-outline">LET'S TALK</a>
+            </div>
+
+            <div class="hero-stats k-reveal" style="--d: 0.36s;">
+              <div class="stat-block">
+                <span class="stat-num">4</span>
+                <span class="stat-lbl">Real Data Projects</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-block">
+                <span class="stat-num">5</span>
+                <span class="stat-lbl">Core Analytics Tools</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-block">
+                <span class="stat-num">4</span>
+                <span class="stat-lbl">Verified Certifications</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Frameless Bottom-Anchored Portrait (Zero Hover Movement) -->
+          <div class="hero-right k-reveal" style="--d: 0.18s;">
+            <div class="portrait-wrap">
+              <img
+                src="nitish.webp"
+                alt="Nitish Redhu"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <!-- Clean Editorial Vector Fallback if local nitish.webp is absent -->
+              <svg class="portrait-fallback" viewBox="0 0 420 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nitish Redhu Editorial Portrait">
+                <rect x="35" y="95" width="350" height="335" fill="#FF3B24" />
+                <circle cx="210" cy="185" r="64" fill="#182232" />
+                <path d="M92 500C92 388 140 326 210 326C280 326 328 388 328 500H92Z" fill="#182232" />
+                <path d="M182 326L210 388L238 326H182Z" fill="#D4E3F5" />
+              </svg>
+            </div>
+          </div>
         </div>
-        <div id="scroll-hint">
-            <div class="scroll-hint-arrow"></div>
-            <span>scroll</span>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 02 — SKILLS I KNOW
+           ================================================================== -->
+      <section class="snap-section" id="sec-02" data-index="1">
+        <div class="section-inner">
+          <div class="sec-eyebrow k-reveal" style="--d: 0.04s;">02 / SKILLS I KNOW</div>
+          <h2 class="sec-heading k-reveal" style="--d: 0.12s;">Tools I Work With.</h2>
+
+          <div class="skills-grid">
+            <article class="skill-card k-reveal" style="--d: 0.16s;">
+              <span class="skill-idx">01</span>
+              <div class="skill-info">
+                <h3 class="skill-name">PostgreSQL / SQL</h3>
+                <p class="skill-sub">Data Cleaning &middot; Joins &middot; Querying</p>
+              </div>
+            </article>
+
+            <article class="skill-card k-reveal" style="--d: 0.22s;">
+              <span class="skill-idx">02</span>
+              <div class="skill-info">
+                <h3 class="skill-name">Power BI &amp; DAX</h3>
+                <p class="skill-sub">Interactive Dashboards &middot; Data Modeling</p>
+              </div>
+            </article>
+
+            <article class="skill-card k-reveal" style="--d: 0.28s;">
+              <span class="skill-idx">03</span>
+              <div class="skill-info">
+                <h3 class="skill-name">Python</h3>
+                <p class="skill-sub">Data Analysis &middot; Pandas &middot; Automation</p>
+              </div>
+            </article>
+
+            <article class="skill-card k-reveal" style="--d: 0.34s;">
+              <span class="skill-idx">04</span>
+              <div class="skill-info">
+                <h3 class="skill-name">R &amp; Statistics</h3>
+                <p class="skill-sub">Regression &middot; Correlation &middot; ggplot2</p>
+              </div>
+            </article>
+
+            <article class="skill-card k-reveal" style="--d: 0.4s;">
+              <span class="skill-idx">05</span>
+              <div class="skill-info">
+                <h3 class="skill-name">Excel</h3>
+                <p class="skill-sub">Pivot Tables &middot; Formulas &middot; Quick Audits</p>
+              </div>
+            </article>
+          </div>
         </div>
-    </div>
-</section>
+      </section>
 
-<div id="main-content">
-    <div class="window-frame">
-        <div class="window-header">
-            <div class="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
-            <div class="nav-links">
-                <a href="index.html">&larr; Home</a>
-                <a href="index.html#projects">Projects</a>
-                <a href="index.html#contact">Contact</a>
+      <!-- ==================================================================
+           SECTION 03 — MY JOURNEY
+           ================================================================== -->
+      <section class="snap-section" id="sec-03" data-index="2">
+        <div class="section-inner">
+          <div class="sec-eyebrow k-reveal" style="--d: 0.04s;">03 / MY JOURNEY</div>
+          <h2 class="sec-heading k-reveal" style="--d: 0.12s;">From Code to Curiosity.</h2>
+
+          <div class="journey-layout">
+            <aside class="journey-aside k-reveal" style="--d: 0.18s;">
+              B.Tech Information Technology<br />
+              JMIT, Radaur &middot; 2022&ndash;2026<br />
+              Focus: Real Datasets &amp; Practical Questions
+            </aside>
+
+            <div class="journey-paragraphs">
+              <p class="k-reveal" style="--d: 0.2s;">
+                I am in my final semester of B.Tech in Information Technology at JMIT, Radaur <strong>(2022&ndash;2026).</strong> I started with software development, but over time I became more interested in understanding the data behind applications.
+              </p>
+              <p class="k-reveal" style="--d: 0.28s;">
+                Instead of just building features, I wanted to know who was using the product, why users were leaving, and what could be improved.
+              </p>
+              <p class="k-reveal" style="--d: 0.36s;">
+                That is how I moved into data analytics. I started working with SQL to explore data, used Power BI to visualize patterns, and learned how to turn raw data into simple, clear insights.
+              </p>
+              <p class="k-reveal" style="--d: 0.44s;">
+                Right now, I am finishing my degree while building real projects with real datasets &mdash; not just practicing, but actually trying to answer real questions: Why do customers leave? What drives sales? Does studying more actually help grades?
+              </p>
             </div>
+          </div>
         </div>
+      </section>
 
-        <div class="page-content">
-            
-            <div class="hero-section reveal active">
-                <div class="final-hero-inner">
-                    <div class="fh-text">
-                        <div class="fh-badge"><span class="fh-badge-dot"></span>Data Analytics &middot; 2026</div>
-                        <h1 class="fh-title">I am<br><span class="line2">Nitish Redhu.</span></h1>
-                        <p class="fh-subtitle">I turn "why is this happening?" into clear answers using data. Currently looking for my first analyst role where I can actually make a difference.</p>
-                        <div class="fh-meta">
-                            <span><i class="fa-solid fa-location-dot"></i> Haryana, India</span>
-                            <span><i class="fa-solid fa-graduation-cap"></i> JMIT Radaur &middot; 2022&ndash;2026</span>
-                            <span><i class="fa-solid fa-chart-bar"></i> SQL &middot; Power BI &middot; Python &middot; R</span>
-                        </div>
-                    </div>
-                    <div class="fh-image">
-                        <div class="profile-card" id="profileTilt">
-                            <img src="nitish.jpg" alt="Nitish Redhu" />
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <!-- ==================================================================
+           SECTION 04 — HOW I ACTUALLY WORK
+           ================================================================== -->
+      <section class="snap-section" id="sec-04" data-index="3">
+        <div class="section-inner">
+          <div class="sec-eyebrow k-reveal" style="--d: 0.04s;">04 / WORKFLOW</div>
+          <h2 class="sec-heading k-reveal" style="--d: 0.12s;">How I Actually Work.</h2>
 
-            <h2 class="sec-head reveal">Skills I Know</h2>
-            <div class="node-banner reveal scale-in d-1">
-                <canvas id="node-canvas"></canvas>
-                <div class="node-pills">
-                    <div class="npill"><i class="fa-solid fa-database"></i> PostgreSQL / SQL</div>
-                    <div class="npill"><i class="fa-solid fa-chart-pie"></i> Power BI &amp; DAX</div>
-                    <div class="npill"><i class="fa-brands fa-python"></i> Python </div>
-                    <div class="npill"><i class="fa-solid fa-square-poll-vertical"></i> R &amp; Statistics</div>
-                    <div class="npill"><i class="fa-solid fa-table"></i>Excel</div>
-                </div>
-            </div>
+          <div class="workflow-grid">
+            <article class="work-card k-reveal" style="--d: 0.18s;">
+              <i class="fa-solid fa-database work-icon" aria-hidden="true"></i>
+              <h3 class="work-title">PostgreSQL / SQL</h3>
+              <p class="work-desc">
+                My first tool on any new dataset. I use it to explore, filter, join tables, and clean messy raw data before I even think about analysis. If the data&rsquo;s not clean, the insights aren&rsquo;t either.
+              </p>
+            </article>
 
-            <div class="story-section">
-                <h2 class="sec-head reveal">My Journey</h2>
-                <div class="story-card reveal scale-in">
-                    <div class="story-text">
-                        <p>I completed my Bachelor in Information Technology at JMIT, Radaur <strong>(2022&ndash;2026).</strong> I started with software development, but over time I became more interested in understanding the data behind applications.</p>
-                        <p>Instead of just building features, I wanted to know who was using the product, why users were leaving, and what could be improved.</p>
-                        <p>That is how I moved into data analytics. I started working with SQL to explore data, used Power BI to visualise patterns, and learned how to turn raw data into simple, clear insights.</p>
-                        <p>Now that I have completed my degree, I am focused on building projects with real datasets and looking for my first data analyst role — not just practicing, but actually trying to answer real questions: Why do customers leave? What drives sales? Does studying more actually help grades?</p>
-                    </div>
-                </div>
-            </div>
+            <article class="work-card k-reveal" style="--d: 0.26s;">
+              <i class="fa-solid fa-chart-pie work-icon" aria-hidden="true"></i>
+              <h3 class="work-title">Power BI &amp; Excel</h3>
+              <p class="work-desc">
+                Where the insights become visible. I build interactive dashboards using DAX that let stakeholders actually explore data &mdash; not just stare at a static chart. Excel for quick stuff; Power BI for the big picture.
+              </p>
+            </article>
 
-            <div class="arsenal-section">
-                <h2 class="sec-head reveal">How I Actually Work</h2>
-                <div class="grid-3">
-                    <div class="skill-box reveal d-1">
-                        <i class="fa-solid fa-database skill-icon"></i>
-                        <span class="skill-title">PostgreSQL / SQL</span>
-                        <div class="skill-desc">My first tool on any new dataset. I use it to explore, filter, join tables, and clean messy raw data before I even think about analysis. If the data&rsquo;s not clean, the insights aren&rsquo;t either.</div>
-                    </div>
-                    <div class="skill-box reveal d-2">
-                        <i class="fa-solid fa-chart-pie skill-icon"></i>
-                        <span class="skill-title">Power BI &amp; Excel</span>
-                        <div class="skill-desc">Where the insights become visible. I build interactive dashboards using DAX that let stakeholders actually explore data &mdash; not just stare at a static chart. Excel for quick stuff; Power BI for the big picture.</div>
-                    </div>
-                    <div class="skill-box reveal d-3">
-                        <i class="fa-brands fa-python skill-icon"></i>
-                        <span class="skill-title">R &amp; Python</span>
-                        <div class="skill-desc">For when the questions get more serious. Linear regression, correlation analysis, ggplot2 visualizations &mdash; for projects where I need to actually prove something, not just show a trend.</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="timeline-section">
-                <h2 class="sec-head reveal">How I Got Here</h2>
-                <div class="timeline">
-                    <div class="timeline-item reveal d-1">
-                        <div class="tl-date">2022</div>
-                        <div class="tl-title">Started B.Tech in Information Technology</div>
-                        <div class="tl-desc">Joined JMIT, Radaur. Like most IT students, I started with coding &mdash; building small projects, learning the basics, exploring different areas in tech.</div>
-                    </div>
-                    <div class="timeline-item reveal d-2">
-                        <div class="tl-date">2023</div>
-                        <div class="tl-title">Got Curious About Data</div>
-                        <div class="tl-desc">While working on projects, I became more interested in the data behind applications &mdash; who was using it, what they were doing, and why things worked or didn&rsquo;t.</div>
-                    </div>
-                    <div class="timeline-item reveal d-3">
-                        <div class="tl-date">2024&ndash;25</div>
-                        <div class="tl-title">Took Data Analytics Seriously</div>
-                        <div class="tl-desc">Made a clear decision to focus on data analytics. Started learning SQL, working with real datasets, and completed the Google Data Analytics Certificate in 2025. This is where things really clicked.</div>
-                    </div>
-                    <div class="timeline-item reveal d-4">
-                        <div class="tl-date">2025</div>
-                        <div class="tl-title">Built Real Projects</div>
-                        <div class="tl-desc">Worked on customer churn, e-commerce analysis, Bellabeat case study, and student productivity. Each project helped me move from just learning tools to actually solving problems.</div>
-                    </div>
-                    <div class="timeline-item reveal">
-                        <div class="tl-date">2026 &rarr;</div>
-                        <div class="tl-title">Looking for My First Role</div>
-                        <div class="tl-desc">Ready to bring my skills into a real team environment where I can keep learning, work on real data problems, and contribute meaningfully.</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="edu-cert-section">
-                <div class="reveal from-left">
-                    <h2 class="sec-head">Education</h2>
-                    <div class="edu-item">
-                        <div class="edu-title">B.Tech &mdash; Information Technology</div>
-                        <div class="edu-meta">JMIT, Radaur &middot; 2022 &mdash; 2026</div>
-                        <div class="edu-desc">Pursuing a full engineering degree while specializing in data analytics on the side &mdash; because I wanted both the technical foundation and the analytical mindset.</div>
-                    </div>
-                </div>
-                <div class="reveal from-right">
-                    <h2 class="sec-head">Certifications</h2>
-                    <div class="certs-container">
-                        <div class="cert-tag"><i class="fa-solid fa-certificate"></i> Google Data Analytics Certificate</div>
-                        <div class="cert-tag"><i class="fa-solid fa-certificate"></i> Associate Data Analyst in SQL (DataCamp)</div>
-                        <div class="cert-tag"><i class="fa-solid fa-certificate"></i> Data Analyst in Power BI (DataCamp)</div>
-                        <div class="cert-tag"><i class="fa-solid fa-certificate"></i> Prompt Engineering for AI (NSDC)</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="looking-for reveal">
-                <h3>What I&rsquo;m looking for &rarr;</h3>
-                <p>I&rsquo;m looking for an entry-level data analyst role where I can work on real business problems &mdash; not just dashboards, but decisions. I enjoy digging into messy data, asking &ldquo;why is this happening?&rdquo;, and turning it into something useful.</p>
-                <a href="index.html#contact" class="lf-btn">Let&rsquo;s Talk <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
+            <article class="work-card k-reveal" style="--d: 0.34s;">
+              <i class="fa-brands fa-python work-icon" aria-hidden="true"></i>
+              <h3 class="work-title">R &amp; Python</h3>
+              <p class="work-desc">
+                For when the questions get more serious. Linear regression, correlation analysis, ggplot2 visualizations &mdash; for projects where I need to actually prove something, not just show a trend.
+              </p>
+            </article>
+          </div>
         </div>
-    </div>
-</div>
+      </section>
 
-<script>
-'use strict';
+      <!-- ==================================================================
+           SECTION 05 — HOW I GOT HERE (TIMELINE)
+           ================================================================== -->
+      <section class="snap-section" id="sec-05" data-index="4">
+        <div class="section-inner">
+          <div class="sec-eyebrow k-reveal" style="--d: 0.04s;">05 / TIMELINE</div>
+          <h2 class="sec-heading k-reveal" style="--d: 0.1s;">How I Got Here.</h2>
 
-const savedTheme = localStorage.getItem('nr-theme') || 'light';
-document.documentElement.setAttribute('data-theme', savedTheme);
+          <div class="timeline-list">
+            <div class="tl-row k-reveal" style="--d: 0.15s;">
+              <span class="tl-year">2022</span>
+              <h3 class="tl-role">Started B.Tech in Information Technology</h3>
+              <p class="tl-detail">Joined JMIT, Radaur. Like most IT students, I started with coding &mdash; building small projects, learning the basics, exploring different areas in tech.</p>
+            </div>
 
-// Cursor
-const cDot = document.getElementById('cDot');
-const cRing = document.getElementById('cRing');
-let mx2=0,my2=0,rx=0,ry=0;
-if (window.innerWidth > 900) {
-    document.addEventListener('mousemove', e => { mx2=e.clientX; my2=e.clientY; cDot.style.left=mx2+'px'; cDot.style.top=my2+'px'; });
-    (function tr(){ rx+=(mx2-rx)*0.18; ry+=(my2-ry)*0.18; cRing.style.left=rx+'px'; cRing.style.top=ry+'px'; requestAnimationFrame(tr); })();
-    document.querySelectorAll('a,.skill-box,.cert-tag,.npill,.lf-btn,.profile-card').forEach(el=>{
-        el.addEventListener('mouseenter',()=>cRing.classList.add('expand'));
-        el.addEventListener('mouseleave',()=>cRing.classList.remove('expand'));
-    });
-}
+            <div class="tl-row k-reveal" style="--d: 0.22s;">
+              <span class="tl-year">2023</span>
+              <h3 class="tl-role">Got Curious About Data</h3>
+              <p class="tl-detail">While working on projects, I became more interested in the data behind applications &mdash; who was using it, what they were doing, and why things worked or didn&rsquo;t.</p>
+            </div>
 
-// ===== UPDATED 4-WORD CINEMATIC SCROLL LOGIC =====
-const seqEl = document.getElementById('scroll-sequence');
-// Array mein 4 words add kiye gaye hain
-const words = [
-    document.getElementById('w-i'),
-    document.getElementById('w-am'),
-    document.getElementById('w-nitish'),
-    document.getElementById('w-redhu')
-];
-const hint = document.getElementById('scroll-hint');
+            <div class="tl-row k-reveal" style="--d: 0.29s;">
+              <span class="tl-year">2024&ndash;25</span>
+              <h3 class="tl-role">Took Data Analytics Seriously</h3>
+              <p class="tl-detail">Made a clear decision to focus on data analytics. Started learning SQL, working with real datasets, and completed the Google Data Analytics Certificate in 2025. This is where things really clicked.</p>
+            </div>
 
-function updateSeq() {
-    const scrolled = -seqEl.getBoundingClientRect().top;
-    const total = seqEl.offsetHeight - window.innerHeight;
-    const p = Math.max(0, Math.min(1, scrolled / total)); 
+            <div class="tl-row k-reveal" style="--d: 0.36s;">
+              <span class="tl-year">2025</span>
+              <h3 class="tl-role">Built Real Projects</h3>
+              <p class="tl-detail">Worked on customer churn, e-commerce analysis, Bellabeat case study, and student productivity. Each project helped me move from just learning tools to actually solving problems.</p>
+            </div>
 
-    hint.classList.toggle('hidden', scrolled > 40);
+            <div class="tl-row k-reveal" style="--d: 0.43s;">
+              <span class="tl-year">2026 &rarr;</span>
+              <h3 class="tl-role">Looking for My First Role</h3>
+              <p class="tl-detail">Ready to bring my skills into a real team environment where I can keep learning, work on real data problems, and contribute meaningfully.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-    // Ab stage ko 4 se multiply kiya hai kyunki 4 steps hain
-    const stage = p * 4;
+      <!-- ==================================================================
+           SECTION 06 — EDUCATION & CERTIFICATIONS
+           ================================================================== -->
+      <section class="snap-section" id="sec-06" data-index="5">
+        <div class="section-inner">
+          <div class="sec-eyebrow k-reveal" style="--d: 0.04s;">06 / CREDENTIALS</div>
+          <h2 class="sec-heading k-reveal" style="--d: 0.12s;">Education &amp; Certifications.</h2>
 
-    words.forEach((w, i) => {
-        let dist = stage - i;
+          <div class="cred-grid">
+            <div class="k-reveal" style="--d: 0.2s;">
+              <div class="cred-col-label">Education</div>
+              <div class="edu-card">
+                <h3 class="edu-degree">B.Tech &mdash; Information Technology</h3>
+                <div class="edu-meta">JMIT, Radaur &middot; 2022 &mdash; 2026</div>
+                <p class="edu-text">
+                  Pursuing a full engineering degree while specializing in data analytics on the side &mdash; because I wanted both the technical foundation and the analytical mindset.
+                </p>
+              </div>
+            </div>
 
-        if (dist > -1 && dist < 1) {
-            w.style.display = 'block';
-            w.style.opacity = 1 - Math.abs(dist);
-            w.style.transform = `scale(${1.0 - (dist * 0.4)})`;
-            w.style.filter = `blur(${Math.abs(dist) * 15}px)`;
-        } else {
-            w.style.display = 'none';
+            <div class="k-reveal" style="--d: 0.28s;">
+              <div class="cred-col-label">Certifications</div>
+              <div class="cert-stack">
+                <div class="cert-badge">
+                  <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                  <span>Google Data Analytics Certificate</span>
+                </div>
+                <div class="cert-badge">
+                  <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                  <span>Associate Data Analyst in SQL (DataCamp)</span>
+                </div>
+                <div class="cert-badge">
+                  <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                  <span>Data Analyst in Power BI (DataCamp)</span>
+                </div>
+                <div class="cert-badge">
+                  <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                  <span>Prompt Engineering for AI (NSDC)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 07 — WHAT I'M LOOKING FOR (CLOSING BANNER)
+           ================================================================== -->
+      <section class="snap-section" id="sec-07" data-index="6">
+        <div class="section-inner closing-wrap">
+          <div>
+            <div class="sec-eyebrow k-reveal" style="--d: 0.04s;">07 / NEXT STEP</div>
+          </div>
+
+          <div class="closing-banner k-reveal" style="--d: 0.14s;">
+            <h2 class="closing-title">What I&rsquo;m looking for &rarr;</h2>
+            <p class="closing-body">
+              I&rsquo;m looking for an entry-level data analyst role where I can work on real business problems &mdash; not just dashboards, but decisions. I enjoy digging into messy data, asking &ldquo;why is this happening?&rdquo;, and turning it into something useful.
+            </p>
+            <a href="index.html#contact" class="closing-cta">Let&rsquo;s Talk &rarr;</a>
+          </div>
+
+          <footer class="minimal-footer k-reveal" style="--d: 0.24s;">
+            Designed &amp; built by Nitish Redhu &middot; Haryana, India &middot; 2026
+          </footer>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    'use strict';
+
+    /* ========================================================================
+       1. SYNCED LIGHT / DARK THEME TOGGLE
+       ======================================================================== */
+    (function initTheme() {
+      const savedTheme = localStorage.getItem('nr-theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+
+      const themeToggle = document.getElementById('themeToggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const current = document.documentElement.getAttribute('data-theme');
+          const next = current === 'light' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', next);
+          localStorage.setItem('nr-theme', next);
+        });
+      }
+    })();
+
+    /* ========================================================================
+       2. SECTION OBSERVER FOR KINETIC FOCUS-BLUR REVEAL & RIGHT RAIL SYNC
+       ======================================================================== */
+    (function initSnapNavigation() {
+      const snapContainer = document.getElementById('snapContainer');
+      const sections = Array.from(document.querySelectorAll('.snap-section'));
+      const railItems = Array.from(document.querySelectorAll('.rail-item'));
+      let activeIndex = 0;
+
+      if (!snapContainer || sections.length === 0) return;
+
+      function setActiveSection(index) {
+        activeIndex = index;
+        railItems.forEach((item, idx) => {
+          item.classList.toggle('active', idx === index);
+        });
+      }
+
+      // Trigger focus-blur kinetic animation and update active rail dot
+      const sectionObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              const idx = Number(entry.target.dataset.index || 0);
+              setActiveSection(idx);
+            }
+          });
+        },
+        {
+          root: snapContainer,
+          threshold: 0.45
         }
-    });
-}
+      );
 
-window.addEventListener('scroll', updateSeq, { passive: true });
-updateSeq(); 
+      sections.forEach((sec) => sectionObserver.observe(sec));
 
-// Scroll reveal for main content
-const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
-}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+      // Click handler for right-side rail dots (01 - 07)
+      railItems.forEach((btn, idx) => {
+        btn.addEventListener('click', () => {
+          const targetSection = sections[idx];
+          if (targetSection) {
+            targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
 
-// Node canvas animation
-(function(){
-    const canvas = document.getElementById('node-canvas');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    let W, H, nodes = [];
-    function resize(){ W=canvas.width=canvas.offsetWidth; H=canvas.height=canvas.offsetHeight; }
-    resize();
-    new ResizeObserver(resize).observe(canvas);
-    for (let i=0;i<30;i++) nodes.push({x:Math.random()*(W||800),y:Math.random()*(H||220),vx:(Math.random()-0.5)*0.6,vy:(Math.random()-0.5)*0.6,r:Math.random()*2+1.5});
-    function draw(){
-        const dark = document.documentElement.getAttribute('data-theme')==='dark';
-        const c = dark?'244,244,240':'17,17,17';
-        ctx.clearRect(0,0,W,H);
-        for(let i=0;i<nodes.length;i++) for(let j=i+1;j<nodes.length;j++){
-            const dx=nodes[i].x-nodes[j].x,dy=nodes[i].y-nodes[j].y,d=Math.sqrt(dx*dx+dy*dy);
-            if(d<130){ ctx.beginPath(); ctx.strokeStyle=`rgba(${c},${(1-d/130)*(dark?.18:.1)})`; ctx.lineWidth=1; ctx.moveTo(nodes[i].x,nodes[i].y); ctx.lineTo(nodes[j].x,nodes[j].y); ctx.stroke(); }
+      // Keyboard ArrowUp / ArrowDown / PageUp / PageDown section navigation
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement ? document.activeElement.tagName : '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+
+        if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+          if (activeIndex < sections.length - 1) {
+            e.preventDefault();
+            sections[activeIndex + 1].scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+          if (activeIndex > 0) {
+            e.preventDefault();
+            sections[activeIndex - 1].scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
         }
-        nodes.forEach(n=>{ n.x+=n.vx; n.y+=n.vy; if(n.x<0||n.x>W)n.vx*=-1; if(n.y<0||n.y>H)n.vy*=-1; ctx.beginPath(); ctx.arc(n.x,n.y,n.r,0,Math.PI*2); ctx.fillStyle=`rgba(${c},${dark?.45:.25})`; ctx.fill(); });
-        requestAnimationFrame(draw);
-    }
-    draw();
-})();
-
-// 3D tilt on image
-const pc = document.getElementById('profileTilt');
-if (pc && window.innerWidth > 900) {
-    pc.addEventListener('mousemove', e => {
-        const r=pc.getBoundingClientRect();
-        pc.style.transform=`perspective(1000px) rotateX(${-((e.clientY-r.top-r.height/2)/25)}deg) rotateY(${(e.clientX-r.left-r.width/2)/25}deg) scale(1.02)`;
-    });
-    pc.addEventListener('mouseleave', () => { pc.style.transition='transform 0.6s cubic-bezier(0.25,1,0.5,1)'; pc.style.transform='perspective(1000px) rotateX(0) rotateY(0) scale(1)'; });
-    pc.addEventListener('mouseenter', () => { pc.style.transition='transform 0.1s ease-out'; });
-}
-</script>
+      });
+    })();
+  </script>
 </body>
+
 </html>
