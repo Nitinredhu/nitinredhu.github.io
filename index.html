@@ -1049,7 +1049,7 @@
        8. STICKY-STACKING SINGLE-PROJECT SLIDE-UP SECTION (#projects)
        ========================================================================== */
     .projects-section {
-      padding: 4.5rem 5rem 6rem;
+      padding: 3.5rem 5rem 16vh;
       border-top: 1px solid var(--border);
       background: var(--bg-main);
       position: relative;
@@ -1061,7 +1061,7 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 1.5rem;
-      margin-bottom: 3rem;
+      margin-bottom: 2.5rem;
     }
 
     .projects-header-row .sec-title {
@@ -1078,27 +1078,26 @@
 
     .stack-project-card {
       position: sticky;
-      top: var(--sticky-top, 26px);
+      top: var(--sticky-top, 28px);
       width: 100%;
-      min-height: 60vh;
+      min-height: 64vh;
       background: var(--stack-card-bg);
       color: var(--stack-card-fg);
       border: 1px solid var(--stack-card-border);
       border-radius: 20px;
       padding: 2.2rem 2.75rem 2.75rem;
-      box-shadow: 0 -18px 44px rgba(0, 0, 0, 0.26);
+      box-shadow: 0 -22px 50px rgba(0, 0, 0, 0.38);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 2rem;
-      margin-bottom: 22vh;
+      margin-bottom: 28vh;
       transform-origin: top center;
-      transition: transform 0.16s linear, box-shadow 0.3s ease;
-      will-change: transform;
+      will-change: transform, opacity, filter;
     }
 
     .stack-project-card:last-child {
-      margin-bottom: 2vh;
+      margin-bottom: 14vh;
     }
 
     .spc-top-bar {
@@ -1719,8 +1718,8 @@
 
         <div class="stack-cards-track" id="stackCardsTrack">
           <!-- PROJECT 01 -->
-          <article class="stack-project-card" style="--sticky-top: 26px; z-index: 1;" data-stack-index="0">
-            <div class="spc-top-bar k-reveal" style="--d: 0.12s;">
+          <article class="stack-project-card" style="--sticky-top: 28px; z-index: 1;" data-stack-index="0">
+            <div class="spc-top-bar">
               <div class="spc-id-wrap">
                 <span class="spc-index">01</span>
                 <div class="spc-heading-block">
@@ -1731,7 +1730,7 @@
               <a href="project-churn.html" class="spc-details-btn">View Details ↗</a>
             </div>
 
-            <div class="spc-body k-reveal" style="--d: 0.2s;">
+            <div class="spc-body">
               <div class="spc-pills">
                 <span class="spc-pill">PostgreSQL</span>
                 <span class="spc-pill">Power BI</span>
@@ -1755,7 +1754,7 @@
           </article>
 
           <!-- PROJECT 02 -->
-          <article class="stack-project-card" style="--sticky-top: 46px; z-index: 2;" data-stack-index="1">
+          <article class="stack-project-card" style="--sticky-top: 28px; z-index: 2;" data-stack-index="1">
             <div class="spc-top-bar">
               <div class="spc-id-wrap">
                 <span class="spc-index">02</span>
@@ -1791,7 +1790,7 @@
           </article>
 
           <!-- PROJECT 03 -->
-          <article class="stack-project-card" style="--sticky-top: 66px; z-index: 3;" data-stack-index="2">
+          <article class="stack-project-card" style="--sticky-top: 28px; z-index: 3;" data-stack-index="2">
             <div class="spc-top-bar">
               <div class="spc-id-wrap">
                 <span class="spc-index">03</span>
@@ -1827,7 +1826,7 @@
           </article>
 
           <!-- PROJECT 04 -->
-          <article class="stack-project-card" style="--sticky-top: 86px; z-index: 4;" data-stack-index="3">
+          <article class="stack-project-card" style="--sticky-top: 28px; z-index: 4;" data-stack-index="3">
             <div class="spc-top-bar">
               <div class="spc-id-wrap">
                 <span class="spc-index">04</span>
@@ -1958,40 +1957,51 @@
     const snapSections = Array.from(document.querySelectorAll('.snap-section'));
     let activeSectionIndex = 0;
 
-    function onScrollFrame() {
-      if (!snapContainer) return;
+    const cardState = stackCards.map(() => ({ scale: 1, opacity: 1 }));
 
-      const scrolled = snapContainer.scrollTop;
-      const total = snapContainer.scrollHeight - snapContainer.clientHeight;
-      if (total > 0 && progressBar) {
-        progressBar.style.width = (scrolled / total * 100) + '%';
-      }
+    function animateStackCards() {
+      if (snapContainer) {
+        const scrolled = snapContainer.scrollTop;
+        const total = snapContainer.scrollHeight - snapContainer.clientHeight;
+        if (total > 0 && progressBar) {
+          progressBar.style.width = (scrolled / total * 100) + '%';
+        }
 
-      const containerRect = snapContainer.getBoundingClientRect();
-      const viewportHeight = snapContainer.clientHeight;
+        const containerRect = snapContainer.getBoundingClientRect();
+        const viewportHeight = snapContainer.clientHeight;
 
-      for (let i = 0; i < stackCards.length - 1; i++) {
-        const currentCard = stackCards[i];
-        const nextCard = stackCards[i + 1];
-        const currentTop = currentCard.getBoundingClientRect().top - containerRect.top;
-        const nextTop = nextCard.getBoundingClientRect().top - containerRect.top;
-        const stickyTop = parseFloat(getComputedStyle(currentCard).top) || 26;
+        for (let i = 0; i < stackCards.length; i++) {
+          const currentCard = stackCards[i];
+          const nextCard = stackCards[i + 1];
+          let targetScale = 1;
+          let targetOpacity = 1;
 
-        if (currentTop <= stickyTop + 4) {
-          const overlap = Math.max(0, viewportHeight - nextTop);
-          const ratio = Math.min(1, overlap / (viewportHeight * 0.65));
-          const scale = 1 - ratio * 0.04;
-          currentCard.style.transform = `scale(${scale.toFixed(4)})`;
-        } else {
-          currentCard.style.transform = 'scale(1)';
+          if (nextCard) {
+            const currentTop = currentCard.getBoundingClientRect().top - containerRect.top;
+            const nextTop = nextCard.getBoundingClientRect().top - containerRect.top;
+            const stickyTop = parseFloat(getComputedStyle(currentCard).top) || 28;
+
+            if (currentTop <= stickyTop + 6) {
+              const distance = Math.max(0, viewportHeight - nextTop);
+              const rawProgress = Math.min(1, distance / (viewportHeight * 0.72));
+              // Smooth cubic ease-out curve
+              const eased = 1 - Math.pow(1 - rawProgress, 3);
+              targetScale = 1 - eased * 0.055;
+              targetOpacity = 1 - eased * 0.45;
+            }
+          }
+
+          cardState[i].scale += (targetScale - cardState[i].scale) * 0.16;
+          cardState[i].opacity += (targetOpacity - cardState[i].opacity) * 0.16;
+
+          currentCard.style.transform = `translate3d(0, 0, 0) scale(${cardState[i].scale.toFixed(4)})`;
+          currentCard.style.opacity = cardState[i].opacity.toFixed(3);
         }
       }
+      requestAnimationFrame(animateStackCards);
     }
 
-    if (snapContainer) {
-      snapContainer.addEventListener('scroll', onScrollFrame, { passive: true });
-    }
-    window.addEventListener('resize', onScrollFrame, { passive: true });
+    requestAnimationFrame(animateStackCards);
 
     // Section-wise IntersectionObserver for kinetic focus-blur reveal
     if (snapContainer && snapSections.length > 0) {
@@ -2006,7 +2016,7 @@
         },
         {
           root: snapContainer,
-          threshold: 0.22
+          threshold: 0.02
         }
       );
 
